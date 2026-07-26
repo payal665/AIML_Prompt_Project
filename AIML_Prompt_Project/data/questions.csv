@@ -1,0 +1,70 @@
+Question,Subject,Question_Length,Difficulty
+What is a noun?,English,4,Easy
+"Prove that the sum of the interior angles of a polygon with n sides is (n-2)*180 degrees, and derive the general formula.",Mathematics,22,Hard
+How does a binary search algorithm work?,Computer Science,7,Medium
+"Design a complete machine learning pipeline for an imbalanced classification problem, explaining feature engineering, sampling techniques, and evaluation metrics.",Data Science,19,Hard
+Define an algorithm.,Computer Science,3,Easy
+What is speed?,Physics,3,Easy
+Explain the causes of the Indian independence movement.,History,8,Medium
+When did World War 2 end?,History,6,Easy
+Define a synonym.,English,3,Easy
+Derive the time-independent Schrodinger equation and explain its significance in quantum mechanics.,Physics,12,Hard
+Derive the Nernst equation and explain its application in calculating cell potential under non-standard conditions.,Chemistry,15,Hard
+Explain how to solve a quadratic equation using the quadratic formula.,Mathematics,11,Medium
+State Newton's first law.,Physics,4,Easy
+Define a dataset.,Data Science,3,Easy
+Explain the process of cellular respiration.,Biology,6,Medium
+Explain the difference between permutation and combination with an example.,Mathematics,10,Medium
+Explain the difference between stack and queue data structures.,Computer Science,9,Medium
+Explain the working principle of a transformer.,Physics,7,Medium
+Explain how a simple pendulum works and the factors affecting its period.,Physics,12,Medium
+Explain the significance of the French Revolution.,History,7,Medium
+What does CPU stand for?,Computer Science,5,Easy
+What is data?,Data Science,3,Easy
+What is RAM?,Computer Science,3,Easy
+What is the pH of pure water?,Chemistry,7,Easy
+Explain the concept of chemical equilibrium.,Chemistry,6,Medium
+Explain how a confusion matrix is used to evaluate a classification model.,Data Science,12,Medium
+Design and analyze the time complexity of an optimal dynamic programming algorithm for the longest common subsequence problem.,Computer Science,18,Hard
+Critically analyze the use of stream of consciousness narrative technique in modernist literature with reference to specific works.,English,18,Hard
+Explain the difference between a metaphor and a simile with examples.,English,11,Medium
+What is an element?,Chemistry,4,Easy
+Derive the gradient descent update rule for logistic regression and explain the effect of the learning rate on convergence.,Data Science,19,Hard
+What is the chemical symbol for water?,Chemistry,7,Easy
+Derive the backpropagation algorithm for a multi-layer neural network and explain how gradients are computed using the chain rule.,Data Science,19,Hard
+What is 5 plus 7?,Mathematics,5,Easy
+"Explain how a red-black tree maintains balance during insertion and deletion, and derive its time complexity.",Computer Science,16,Hard
+Define an atom.,Chemistry,3,Easy
+What is the value of pi up to two decimal places?,Mathematics,11,Easy
+Derive Maxwell's equations in integral and differential form and explain their physical significance in electromagnetism.,Physics,15,Hard
+Derive the rate law for a complex multi-step reaction mechanism and explain the role of the rate-determining step.,Chemistry,18,Hard
+Analyze and compare the time and space complexity trade-offs of B-trees versus hash tables for large-scale database indexing.,Computer Science,18,Hard
+Derive the formula for the area under a curve using integration and explain its applications in real-world problems.,Mathematics,18,Hard
+How do you find the derivative of a polynomial function?,Mathematics,10,Medium
+"Explain the Krebs cycle in detail, including all intermediate molecules and energy yield calculations.",Biology,14,Hard
+Explain how recursion works with an example.,Computer Science,7,Medium
+What is a cell?,Biology,4,Easy
+"Critically analyze the geopolitical and economic factors that led to the outbreak of World War 1, evaluating multiple historiographical perspectives.",History,20,Hard
+"Analyze the motion of a projectile launched at an angle, deriving equations for range, maximum height, and time of flight.",Physics,20,Hard
+How does the k-nearest neighbors algorithm classify data points?,Data Science,9,Medium
+How does the periodic table organize elements?,Chemistry,7,Medium
+"Explain the mathematical foundation of support vector machines, deriving the optimization problem for maximizing the margin.",Data Science,16,Hard
+Name the powerhouse of the cell.,Biology,6,Easy
+Explain the quantum mechanical model of the atom and derive the electron configuration rules using Hund's rule and Pauli's exclusion principle.,Chemistry,21,Hard
+What is an even number?,Mathematics,5,Easy
+Define a prime number.,Mathematics,4,Easy
+Explain the difference between speed and velocity with examples.,Physics,9,Medium
+Explain the difference between supervised and unsupervised learning.,Data Science,8,Medium
+What is gravity?,Physics,3,Easy
+How do vaccines help the immune system fight diseases?,Biology,9,Medium
+"Analyze the molecular mechanism of DNA replication, including the role of enzymes like helicase, primase, and DNA polymerase.",Biology,18,Hard
+Prove the fundamental theorem of calculus and explain its significance in connecting differentiation and integration.,Mathematics,15,Hard
+Explain how the human digestive system processes food.,Biology,8,Medium
+What is a variable in programming?,Computer Science,6,Easy
+Explain the concept of limits in calculus with an example.,Mathematics,10,Medium
+Who was the first Prime Minister of India?,History,8,Easy
+"How does Newton's second law relate force, mass and acceleration?",Physics,10,Medium
+Explain the difference between an exothermic and endothermic reaction.,Chemistry,9,Medium
+Explain the difference between active and passive voice with examples.,English,10,Medium
+What is the SI unit of force?,Physics,7,Easy
+What is photosynthesis?,Biology,3,Easy
